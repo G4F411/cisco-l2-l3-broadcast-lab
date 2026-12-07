@@ -13,7 +13,7 @@ Laboratório prático desenvolvido no **Cisco Packet Tracer** com o objetivo de 
 
 ## Arquitetura da Topologia
 
-![Topologia no Cisco Packet Tracer](imagens/topologia.png)
+![Topologia no Cisco Packet Tracer](topologia.png)
 
 - **Roteador:** Cisco 2901 (`Router0` / hostname `Router`)
   - `GigabitEthernet0/0` → `192.168.10.1/24` (conectada ao `switch1`)
@@ -43,5 +43,5 @@ Para validar o roteamento entre as duas sub-redes (`192.168.10.0/24` e `192.168.
 - **Resultado:** Comunicação estabelecida com sucesso (`Reply from 192.168.20.5`).
 - **Observação técnica:** O primeiro pacote sofreu *timeout* devido à resolução ARP inicial entre os dispositivos, com 100% de resposta nos pacotes seguintes.
 
-![Teste de ping entre sub-redes](imagens/ping-sucesso.png)
+![Teste de ping entre sub-redes](ping-sucesso.png)
 
